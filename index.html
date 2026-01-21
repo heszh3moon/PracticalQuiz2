@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Solar System Practical Quiz 2</title>
+    <script src="script/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene>
+      
+      <a-assets>
+        <img id="sunTex" src="texture/2k_sun.jpg">
+        <img id="mercuryTex" src="texture/2k_mercury.jpg">
+        <img id="venusTex" src="texture/2k_venus_atmosphere.jpg">
+        <img id="earthTex" src="texture/2k_earth_daymap.jpg">
+        <img id="moonTex" src="texture/2k_moon.jpg">
+        <img id="marsTex" src="texture/2k_mars.jpg">
+        <img id="jupiterTex" src="texture/2k_jupiter.jpg">
+        <img id="saturnTex" src="texture/2k_saturn.jpg">
+        <img id="saturnRingTex" src="texture/2k_saturn_ring_alpha.png">
+        <img id="uranusTex" src="texture/2k_uranus.jpg">
+        <img id="neptuneTex" src="texture/2k_neptune.jpg">
+        <img id="starsTex" src="texture/2k_stars_milky_way.jpg">
+      </a-assets>
+
+      <a-sky src="#starsTex"></a-sky>
+
+      <a-sphere id="sun" position="0 0 0" radius="10" src="#sunTex" 
+                animation="property: rotation; to: 0 360 0; loop: true; dur: 50000; easing: linear">
+      </a-sphere>
+
+      <a-ring color="white" radius-inner="15.8" radius-outer="16.2" rotation="90 0 0" opacity="0.1"></a-ring>
+      <a-entity animation="property: rotation; to: 0 360 0; loop: true; dur: 4000; easing: linear">
+        <a-sphere position="16 0 0" radius="0.8" src="#mercuryTex"></a-sphere>
+      </a-entity>
+
+      <a-ring color="white" radius-inner="21.8" radius-outer="22.2" rotation="90 0 0" opacity="0.1"></a-ring>
+      <a-entity animation="property: rotation; to: 0 360 0; loop: true; dur: 7000; easing: linear">
+        <a-sphere position="22 0 0" radius="1.4" src="#venusTex"></a-sphere>
+      </a-entity>
+
+      <a-ring color="white" radius-inner="29.8" radius-outer="30.2" rotation="90 0 0" opacity="0.1"></a-ring>
+      <a-entity animation="property: rotation; to: 0 360 0; loop: true; dur: 12000; easing: linear">
+        <a-sphere position="30 0 0" radius="1.8" src="#earthTex">
+            <a-entity animation="property: rotation; to: 0 360 0; loop: true; dur: 3000; easing: linear">
+                <a-sphere position="2.5 0 0" radius="0.4" src="#moonTex"></a-sphere>
+            </a-entity>
+        </a-sphere>
+      </a-entity>
+
+      <a-ring color="white" radius-inner="39.8" radius-outer="40.2" rotation="90 0 0" opacity="0.1"></a-ring>
+      <a-entity animation="property: rotation; to: 0 360 0; loop: true; dur: 16000; easing: linear">
+        <a-sphere position="40 0 0" radius="1.2" src="#marsTex"></a-sphere>
+      </a-entity>
+
+      <a-ring color="white" radius-inner="54.8" radius-outer="55.2" rotation="90 0 0" opacity="0.1"></a-ring>
+      <a-entity animation="property: rotation; to: 0 360 0; loop: true; dur: 30000; easing: linear">
+        <a-sphere position="55 0 0" radius="5" src="#jupiterTex"></a-sphere>
+      </a-entity>
+
+      <a-ring color="white" radius-inner="71.8" radius-outer="72.2" rotation="90 0 0" opacity="0.1"></a-ring>
+      <a-entity animation="property: rotation; to: 0 360 0; loop: true; dur: 45000; easing: linear">
+        <a-sphere position="72 0 0" radius="4.5" src="#saturnTex">
+           <a-ring src="#saturnRingTex" radius-inner="5" radius-outer="9" rotation="90 0 0" material="transparent: true; side: double"></a-ring>
+        </a-sphere>
+      </a-entity>
+
+      <a-ring color="white" radius-inner="89.8" radius-outer="90.2" rotation="90 0 0" opacity="0.1"></a-ring>
+      <a-entity animation="property: rotation; to: 0 360 0; loop: true; dur: 65000; easing: linear">
+        <a-sphere position="90 0 0" radius="2.8" src="#uranusTex"></a-sphere>
+      </a-entity>
+
+      <a-ring color="white" radius-inner="104.8" radius-outer="105.2" rotation="90 0 0" opacity="0.1"></a-ring>
+      <a-entity animation="property: rotation; to: 0 360 0; loop: true; dur: 85000; easing: linear">
+        <a-sphere position="105 0 0" radius="2.8" src="#neptuneTex"></a-sphere>
+      </a-entity>
+
+      <a-entity position="0 70 130" rotation="-30 0 0">
+        <a-camera></a-camera>
+      </a-entity>
+
+    </a-scene>
+  </body>
+</html>
